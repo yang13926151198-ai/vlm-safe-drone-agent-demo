@@ -1,0 +1,24 @@
+{
+  "mission_request": {
+    "text": "Match a cleaner reference-like half-body portrait.",
+    "mission_mode": "precision",
+    "reference_image": true
+  },
+  "vlm_output": {
+    "person_visible": true,
+    "composition_score": 0.76,
+    "selected_target_frames": [
+      {
+        "frame_id": "precision_1",
+        "framing_profile": "environmental_half_body",
+        "subject_position": "right",
+        "viewpoint": "front_right"
+      }
+    ],
+    "quality": {
+      "face_clear": true,
+      "motion_blur": false
+    }
+  }
+}
+

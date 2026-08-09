@@ -1,0 +1,24 @@
+{
+  "mission_request": {
+    "text": "Take a centered half-body portrait with the subject clearly visible.",
+    "mission_mode": "quick",
+    "reference_image": false
+  },
+  "vlm_output": {
+    "person_visible": true,
+    "composition_score": 0.83,
+    "selected_target_frames": [
+      {
+        "frame_id": "quick_1",
+        "framing_profile": "centered_half_body",
+        "subject_position": "center",
+        "viewpoint": "front"
+      }
+    ],
+    "quality": {
+      "face_clear": true,
+      "overexposed": false
+    }
+  }
+}
+

@@ -1,0 +1,36 @@
+{
+  "mission_request": {
+    "text": "Generate three clearly different portrait framing options.",
+    "mission_mode": "director",
+    "reference_image": false
+  },
+  "vlm_output": {
+    "person_visible": true,
+    "composition_score": 0.81,
+    "selected_target_frames": [
+      {
+        "frame_id": "director_1",
+        "framing_profile": "left_third_half_body",
+        "subject_position": "left_third",
+        "viewpoint": "front_left"
+      },
+      {
+        "frame_id": "director_2",
+        "framing_profile": "centered_half_body",
+        "subject_position": "center",
+        "viewpoint": "front"
+      },
+      {
+        "frame_id": "director_3",
+        "framing_profile": "full_body_portrait",
+        "subject_position": "center",
+        "viewpoint": "front"
+      }
+    ],
+    "quality": {
+      "face_clear": true,
+      "motion_blur": false
+    }
+  }
+}
+
